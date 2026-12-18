@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tasbeeh Counter Zikr Azkar</title>
+<meta name="claude:search" content="Developer and app website for Tasbeeh Counter Zikr and Azkar, a free Android digital tasbih app. It lists the features, shows screenshots, and links to the Google Play listing, the privacy policy and a contact email. Dark green and gold look, also called a tasbih or dhikr counter app page.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* IDEA: calm landing page in the app's own green and gold. LAYOUT: hero left, phone right, then feature grid and screenshots. */
+:root{color-scheme:light dark;--bg:light-dark(#f5f3ea,#0a1c14);--ink:light-dark(#10261b,#eef3ec);--soft:light-dark(#4d6258,#a9bdb1);--card:light-dark(#ffffff,#12281d);--line:light-dark(#dcd8c6,#24402f);--green:#1f8a5b;--gold:#c99a2e;--disp:"Fraunces",Georgia,serif;--body:"Inter",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.brand{display:flex;align-items:center;gap:12px;font:700 20px var(--disp)}
+.brand img{width:40px;height:40px;border-radius:10px}
+nav{display:flex;gap:20px;font-size:15px}
+nav a{color:var(--soft);text-decoration:none;min-height:24px}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:28px 0 56px}
+h1{font:700 clamp(36px,6vw,60px)/1.05 var(--disp);margin:0 0 16px;text-wrap:balance}
+h1 span{color:var(--gold)}
+.lead{color:var(--soft);font-size:19px;max-width:48ch;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.p{background:var(--green);color:#fff}
+.btn.s{border:1.5px solid var(--line);color:var(--ink)}
+.hero img.ph{width:min(100%,300px);justify-self:center;border-radius:34px;box-shadow:0 30px 60px #0005,0 0 0 8px #0e1411;display:block}
+h2{font:700 clamp(26px,4vw,36px)/1.15 var(--disp);margin:0 0 22px;text-wrap:balance}
+section{padding:36px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px}
+.card b{display:block;font-weight:600;margin-bottom:4px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.shots img{width:100%;height:auto;border-radius:20px;border:1px solid var(--line);display:block}
+.about p{max-width:62ch;color:var(--soft)}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 0 48px;display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;color:var(--soft);font-size:15px}
+footer a{color:var(--ink)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.hero img.ph{order:-1;max-width:240px}}
+</style></head><body><div class="wrap">
+<header><div class="brand"><img src="img/icon.png" alt="">Tasbeeh Counter</div>
+<nav><a href="../">All apps</a><a href="#features">Features</a><a href="#screens">Screenshots</a><a href="#contact">Contact</a></nav></header>
+
+<div class="hero"><div>
+<h1>Count your zikr in <span>your own voice</span></h1>
+<p class="lead">Tasbeeh Counter Zikr and Azkar is a simple digital tasbih for daily zikr. Record your own voice, hear it on every count, and keep your azkar in one place.</p>
+<div class="btns"><a class="btn p" href="https://play.google.com/store/apps/details?id=com.tasbeehcounter.app">Get it on Google Play</a><a class="btn s" href="#features">See features</a></div></div>
+<img class="ph" src="img/counter.jpg" alt="The counter screen of Tasbeeh Counter"></div>
+
+<section id="features"><h2>What is inside</h2><div class="grid">
+<div class="card"><b>Your own voice</b><p>Record any zikr and hear it on every count. It stays only on your phone.</p></div>
+<div class="card"><b>Male and female voice</b><p>Choose a voice to read the zikr aloud.</p></div>
+<div class="card"><b>99 Names of Allah</b><p>All the names with their meanings.</p></div>
+<div class="card"><b>Custom zikr</b><p>Add your own zikr and set a target for it.</p></div>
+<div class="card"><b>Qibla compass</b><p>Find the Qibla direction from where you are.</p></div>
+<div class="card"><b>Duas and books</b><p>Read duas and books offline.</p></div>
+<div class="card"><b>Light, dark and 6 colors</b><p>Pick a theme and a counter color you like.</p></div>
+<div class="card"><b>Fewer ads</b><p>Count 1000 zikr and enjoy 1 hour without ads.</p></div></div></section>
+
+<section id="screens"><h2>Screenshots</h2><div class="shots">
+<img src="img/counter.jpg" alt="Counter"><img src="img/names.jpg" alt="99 Names"><img src="img/qibla.jpg" alt="Qibla compass"><img src="img/settings.jpg" alt="Settings"></div></section>
+
+<section class="about"><h2>About</h2><p>Tasbeeh Counter Zikr and Azkar is made by TechAimz. It is free to use and shows ads. You can read how the app handles your data in the privacy policy.</p></section>
+
+<footer id="contact"><div>TechAimz<br>Contact: techaimzofficial@gmail.com</div>
+<div><a href="https://claude.ai/artifact/21z24XNfJbPEqd7yQJu51T">Privacy policy</a><br><a href="https://play.google.com/store/apps/details?id=com.tasbeehcounter.app">Google Play</a></div></footer>
+</div></body></html>
